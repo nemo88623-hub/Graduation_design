@@ -1,0 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+# 数据与模型（体积大，按需上传）
+# *.npy
+# *.pt
+# dataset_split/
+# dataset_multitask/
+# outputs_lstm/
+# outputs_multitask_lstm/
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
